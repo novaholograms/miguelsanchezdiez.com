@@ -15,15 +15,15 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light;--bg:#fff;--ink:#111418;--mute:#5a606b;--rule:#e3e5e9;--navy:#0c2044;--navy2:#c8d2e6;--court:#1b4c9c;--ball:#e4ec5b;--serif:Newsreader,Georgia,serif;--sans:"Hanken Grotesk",system-ui,sans-serif}
+:root{color-scheme:light;--bg:#fff;--ink:#111418;--mute:#5a606b;--rule:#e3e5e9;--navy:#0c2044;--navy2:#c8d2e6;--serif:Newsreader,Georgia,serif;--sans:"Hanken Grotesk",system-ui,sans-serif}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:64px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
 a{color:inherit}
 button{font:inherit;color:inherit;cursor:pointer}
-a:focus-visible,button:focus-visible,canvas:focus-visible{outline:2px solid var(--navy);outline-offset:3px}
-.dark a:focus-visible,.dark button:focus-visible,.dark canvas:focus-visible{outline-color:#fff}
+a:focus-visible,button:focus-visible{outline:2px solid var(--navy);outline-offset:3px}
+.dark a:focus-visible,.dark button:focus-visible{outline-color:#fff}
 .in{max-width:1140px;margin:auto;padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
 .dark{background:var(--navy);color:#fff}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:99px;border:1px solid #fff;background:#fff;color:var(--navy);font-weight:600;font-size:16px;text-decoration:none;transition:background .2s,color .2s}
@@ -44,17 +44,16 @@ header nav a.on::after{transform:none}
 .lang button{font:500 13px/1 var(--sans);border:0;background:none;color:var(--mute);border-radius:99px;min-height:40px;min-width:44px}
 .lang button[aria-pressed=true]{background:var(--navy);color:#fff}
 /* hero */
-.hero .top{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px 64px;align-items:center;padding-top:clamp(40px,6vw,80px);padding-bottom:clamp(36px,5vw,64px)}
-img.me{display:block;width:clamp(200px,31vw,380px);height:auto;aspect-ratio:1;border-radius:50%;object-fit:cover;border:4px solid #fff}
-h1{font:400 clamp(42px,6vw,74px)/1.02 var(--serif);margin:0;letter-spacing:-.015em}
-.hero p{font-size:clamp(18px,1.9vw,21px);line-height:1.5;color:var(--navy2);margin:22px 0 0;max-width:36ch}
-.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
-.hero dl{margin:0;display:grid;grid-template-columns:auto auto auto auto;justify-content:space-between;gap:18px 40px;border-top:1px solid rgba(255,255,255,.2);padding:22px 0 30px}
-.hero dt{font-size:14px;color:var(--navy2)}
+.hero .in{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:48px;align-items:end;padding-top:clamp(64px,11vw,140px);padding-bottom:clamp(48px,7vw,88px)}
+@media(max-width:820px){.hero .in{grid-template-columns:minmax(0,1fr);gap:36px}}
+img.me{display:block;width:clamp(120px,13vw,168px);height:auto;aspect-ratio:1;border-radius:50%;object-fit:cover;border:3px solid rgba(255,255,255,.9);margin:0 0 28px}
+h1{font:400 clamp(42px,6.4vw,76px)/1.02 var(--serif);margin:0;letter-spacing:-.015em}
+.hero p{font-size:clamp(18px,1.9vw,21px);line-height:1.5;color:var(--navy2);margin:22px 0 0;max-width:34ch}
+.hero dl{margin:0;display:grid;gap:14px;border-top:1px solid rgba(255,255,255,.2);padding-top:20px}
+.hero dt{font-size:13px;color:var(--navy2)}
 .hero dd{margin:2px 0 0;font-size:16px}
-.hero dd a{text-underline-offset:4px;text-decoration-color:rgba(255,255,255,.4)}
-@media(max-width:900px){.hero dl{grid-template-columns:minmax(0,1fr) minmax(0,1fr);justify-content:stretch}}
-@media(max-width:640px){.hero .top{grid-template-columns:minmax(0,1fr)}img.me{order:-1;width:190px}.hero dl{grid-template-columns:minmax(0,1fr);gap:14px}}
+.hero dd a{text-decoration:underline;text-decoration-color:rgba(255,255,255,.4);text-underline-offset:4px}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
 /* sections */
 section{padding-top:clamp(64px,8vw,104px)}
 .row{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:24px 56px}
@@ -94,22 +93,6 @@ h3.sub{font:600 15px/1.4 var(--sans);color:var(--mute);margin:0 0 18px}
 .say .note{font-size:15px;font-style:italic}
 @media(max-width:900px){.view{grid-template-columns:minmax(0,1fr)}.pick{grid-row:auto;grid-column:auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:14px;order:1}.say{order:2;min-height:0}.pick button{display:block;border:0;padding:0 0 8px}.pick b{display:block;font-size:16px;margin-top:8px}.pick small{margin-top:8px}.pick small+b{margin-top:0}}
 @media(max-width:600px){.pick{gap:8px}.pick b,.pick small{display:none}.stage.v{aspect-ratio:4/5}}
-/* game */
-.game{margin-top:clamp(64px,8vw,104px);padding:clamp(48px,6vw,80px) 0}
-.ghead{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px 40px;align-items:end;margin-bottom:26px}
-.ghead p{color:var(--navy2);margin:12px 0 0;max-width:52ch}
-.score{display:flex;gap:32px}
-.score div{font-size:14px;color:var(--navy2)}
-.score output{display:block;font:400 46px/1 var(--serif);color:#fff;font-variant-numeric:tabular-nums;min-width:1.4em}
-.court{position:relative;aspect-ratio:2/1;width:min(100%,150vh);margin:auto}
-.court canvas{display:block;width:100%;height:100%;border-radius:6px;touch-action:pan-y}
-.court.play canvas{touch-action:none;cursor:none}
-.over{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;text-align:center;padding:16px;pointer-events:none}
-.over button{pointer-events:auto;box-shadow:0 6px 24px rgba(5,16,40,.35)}
-.over p{margin:0;font:400 clamp(22px,2.6vw,30px)/1.25 var(--serif);background:var(--navy);padding:10px 20px;border-radius:8px}
-.over p:empty,.court.play .over{display:none}
-.how{font-size:15px;color:var(--navy2);margin:16px 0 0;text-align:center}
-@media(max-width:700px){.ghead{grid-template-columns:minmax(0,1fr)}.court{aspect-ratio:10/17;width:min(100%,300px)}}
 /* projects */
 .side{position:sticky;top:96px;align-self:start}
 @media(max-width:820px){.side{position:static;margin-bottom:28px}}
@@ -169,13 +152,10 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;ma
 
 <div class="hero dark" id="top">
   <div class="in">
-    <div class="top">
-      <div>
-        <h1>Miguel Sánchez<br>Díez de la Lastra</h1>
-        <p data-t="intro">Estudiante de ADE de 22 años. Me dedico a aplicar la IA en diferentes negocios y sectores para mejorar o construir procesos y sistemas.</p>
-        <div class="acts"><a class="btn" href="#demos" data-t="bSee">Ver ejemplos</a><a class="btn line" href="#game" data-t="bPlay">Juega un punto conmigo</a></div>
-      </div>
+    <div>
       <img class="me" src="foto.jpg" width="790" height="790" alt="Miguel Sánchez Díez de la Lastra">
+      <h1>Miguel Sánchez<br>Díez de la Lastra</h1>
+      <p data-t="intro">Estudiante de ADE de 22 años. Me dedico a aplicar la IA en diferentes negocios y sectores para mejorar o construir procesos y sistemas.</p>
     </div>
     <dl>
       <div><dt data-t="dBase">Ciudad</dt><dd>Madrid</dd></div>
@@ -221,20 +201,6 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;ma
     </div>
   </section>
 
-  <div class="game dark" id="game">
-    <div class="in">
-      <div class="ghead">
-        <div><h2 data-t="gT">Juega un punto conmigo</h2><p data-t="gP"></p></div>
-        <div class="score"><div><output id="hits">0</output><span data-t="gHits">Golpes</span></div><div><output id="best">0</output><span data-t="gBest">Tu récord</span></div></div>
-      </div>
-      <div class="court" id="court">
-        <canvas id="cv" tabindex="0" role="img"></canvas>
-        <div class="over"><p id="msg" role="status"></p><button class="btn" id="start">Empezar</button></div>
-      </div>
-      <p class="how" data-t="gHow"></p>
-    </div>
-  </div>
-
   <section id="projects" class="in row">
     <div class="side">
       <h2 data-t="nProj">Proyectos</h2>
@@ -264,14 +230,14 @@ const T={
   v1:"Creo que la inteligencia artificial va a transformar muchos sectores de la economía y va a cambiar muchísimos puestos de trabajo. Adaptarse a ella es imprescindible.",
   v2:"No es algo del futuro: ya está pasando. Yo la uso cada día para crear productos y la aplico en mis propios negocios, donde también hago automatizaciones.",
   pIntro:"Mis tres proyectos, en orden, y por qué empecé cada uno.",
-  cText:"Si quieres conocerme mejor o crees que puedo encajar en tu equipo, escríbeme.",why:"Por qué",top:"Mi mayor cualidad",nDemo:"Mejor ver que creer",dIntro:"Cuatro ejemplos reales de cómo he aplicado la IA en mis negocios.",real:"Grabación real de Nova Manager, con datos ficticios.",bSee:"Ver ejemplos",bPlay:"Juega un punto conmigo",gT:"Juega un punto conmigo",gP:"El pádel es el deporte que practico. Devuelve la bola: con cada golpe va un poco más rápida.",gHow:"Mueve el ratón, desliza el dedo o usa las flechas.",gGo:"Empezar",gAgain:"Otra vez",gHits:"Golpes",gBest:"Tu récord",you:"Tú",gEnd:n=>n?`Punto para Miguel. Has devuelto ${n} ${n===1?"bola":"bolas"}.`:"Punto para Miguel. ¿La revancha?",now:"hoy",watch:"Ver en vídeo",copy:"Copiar correo",copied:"Copiado",write:"Escríbeme"},
+  cText:"Si quieres conocerme mejor o crees que puedo encajar en tu equipo, escríbeme.",why:"Por qué",top:"Mi mayor cualidad",nDemo:"Mejor ver que creer",dIntro:"Cuatro ejemplos reales de cómo he aplicado la IA en mis negocios.",real:"Grabación real de Nova Manager, con datos ficticios.",now:"hoy",watch:"Ver en vídeo",copy:"Copiar correo",copied:"Copiado",write:"Escríbeme"},
  en:{nAbout:"About me",nProj:"Projects",nCon:"Contact",nVis:"My vision",nMe:"Who I am",nPas:"Passions",
   intro:"22-year-old Business Administration student. I apply AI across different businesses and sectors to improve or build processes and systems.",
   dBase:"City",dStudy:"Studies",dStudyV:"Business Administration · Universidad Autónoma de Madrid, 2027",dLang:"Languages",dLangV:"Spanish (native) · English, advanced",nSeek:"What I'm looking for",k1:"An internship at a company that understands the impact of AI and has a great culture and working environment.",k2:"I have no preference for any sector: what matters most to me is the team and the way it works.",dMail:"Email",
   v1:"I believe artificial intelligence will transform many sectors of the economy and change a great many jobs. Adapting to it is essential.",
   v2:"It isn't the future: it's already happening. I use it every day to create products and apply it in my own businesses, where I also build automations.",
   pIntro:"My three projects, in order, and why I started each one.",
-  cText:"If you'd like to get to know me better or think I could fit in your team, drop me a line.",why:"Why",top:"My greatest strength",nDemo:"Seeing is believing",dIntro:"Four real examples of how I've applied AI in my businesses.",real:"Real Nova Manager recording, with fictitious data.",bSee:"See examples",bPlay:"Play a point with me",gT:"Play a point with me",gP:"Padel is the sport I play. Return the ball: it gets a little faster with every shot.",gHow:"Move the mouse, slide your finger or use the arrow keys.",gGo:"Start",gAgain:"Play again",gHits:"Shots",gBest:"Your best",you:"You",gEnd:n=>n?`Point to Miguel. You returned ${n} ${n===1?"ball":"balls"}.`:"Point to Miguel. Rematch?",now:"now",watch:"Watch the video",copy:"Copy email",copied:"Copied",write:"Write to me"}
+  cText:"If you'd like to get to know me better or think I could fit in your team, drop me a line.",why:"Why",top:"My greatest strength",nDemo:"Seeing is believing",dIntro:"Four real examples of how I've applied AI in my businesses.",real:"Real Nova Manager recording, with fictitious data.",now:"now",watch:"Watch the video",copy:"Copy email",copied:"Copied",write:"Write to me"}
 };
 const TRAITS=[
  {top:1,h:{es:"Me adapto rápido",en:"I adapt fast"},p:{es:"Cuando sale una herramienta nueva, la pruebo y aprendo a usarla enseguida. La IA avanza cada mes, y adaptarse rápido marca la diferencia.",en:"When a new tool comes out, I try it and learn to use it right away. AI moves forward every month, and adapting fast makes the difference."}},
@@ -366,66 +332,12 @@ function render(){
   all('.figs b').forEach(e=>figObs.observe(e));
   timeline();mark();
   $('copy').textContent=T[L].copy;
-  $('cv').setAttribute('aria-label',T[L].gT+'. '+T[L].gHow);
-  $('start').textContent=over?T[L].gAgain:T[L].gGo;$('msg').textContent=over?T[L].gEnd(hits):'';
   $('es').setAttribute('aria-pressed',L==='es');$('en').setAttribute('aria-pressed',L==='en');
 }
 
-/* peloteo: pista de 20 × 10 m; u = largo, v = ancho */
-const cv=$('cv'),g=cv.getContext('2d'),PU=1.3,RU=18.7,R=1.15;
-let hits=0,best=0,over=false,playing=false,me=5,want=5,riv=5,aim=0,key=0,sp=8,ball,trail=[],last=0,raf=0,vert=false,W=0,H=0,inView=false;
-try{best=+localStorage.getItem('ms-best')||0}catch(e){}$('best').textContent=best;
-const serve=()=>{const a=(Math.random()-.5)*.7;ball={u:6,v:5,du:sp*Math.cos(a),dv:sp*Math.sin(a)};trail=[]};
-const near=(a,b,m)=>a+Math.max(-m,Math.min(m,b-a));
-function size(){const r=$('court').getBoundingClientRect(),k=Math.min(2,devicePixelRatio||1);W=r.width;H=r.height;vert=H>W;cv.width=W*k;cv.height=H*k;g.setTransform(k,0,0,k,0,0);draw()}
-/* de metros a píxeles; en vertical, tu lado queda abajo */
-const P=(u,v)=>vert?[v/10*W,H-u/20*H]:[u/20*W,v/10*H];
-function seg(u1,v1,u2,v2,w,c){g.beginPath();g.moveTo(...P(u1,v1));g.lineTo(...P(u2,v2));g.lineWidth=w;g.strokeStyle=c;g.stroke()}
-function draw(){
-  if(!W||!ball)return;const s=vert?W/10:H/10,ln=Math.max(1.5,s*.05);
-  g.fillStyle='#1b4c9c';g.fillRect(0,0,W,H);
-  g.lineCap='butt';const w='rgba(255,255,255,.85)';
-  seg(3.05,0,3.05,10,ln,w);seg(16.95,0,16.95,10,ln,w);seg(3.05,5,16.95,5,ln,w);
-  seg(10,0,10,10,ln*2.4,'#0c2044');seg(10,0,10,10,ln*.9,'#fff');
-  g.lineWidth=ln*3;g.strokeStyle='rgba(255,255,255,.55)';g.strokeRect(0,0,W,H);
-  g.font='600 14px "Hanken Grotesk",system-ui,sans-serif';g.fillStyle='#fff';g.textBaseline='middle';
-  g.textAlign='left';const lab=(t,u)=>{const p=P(u,0);if(vert)g.fillText(t,14,p[1]+(u<10?-18:18));else{g.textAlign=u<10?'left':'right';g.fillText(t,p[0]+(u<10?14:-14),20)}};
-  lab(T[L].you,0);lab('Miguel',20);
-  g.lineCap='round';seg(PU,me-R+.15,PU,me+R-.15,s*.3,'#fff');seg(RU,riv-R+.15,RU,riv+R-.15,s*.3,'#c8d2e6');
-  trail.forEach((t,i)=>{g.beginPath();g.arc(...P(t[0],t[1]),s*.2*(i/trail.length),0,7);g.fillStyle=`rgba(228,236,91,${.3*i/trail.length})`;g.fill()});
-  const b=P(ball.u,ball.v);
-  g.beginPath();g.arc(b[0]+s*.1,b[1]+s*.14,s*.24,0,7);g.fillStyle='rgba(5,16,40,.35)';g.fill();
-  g.beginPath();g.arc(b[0],b[1],s*.24,0,7);g.fillStyle='#e4ec5b';g.fill();
-}
-function step(dt){
-  if(key)want=Math.max(R,Math.min(10-R,want+key*13*dt));
-  me=playing?near(me,want,40*dt):near(me,ball.du<0?ball.v:5,7*dt);
-  riv=near(riv,ball.du>0?ball.v+aim:5,(5+sp)*dt);
-  ball.u+=ball.du*dt;ball.v+=ball.dv*dt;
-  if(ball.v<.25){ball.v=.25;ball.dv=Math.abs(ball.dv)}if(ball.v>9.75){ball.v=9.75;ball.dv=-Math.abs(ball.dv)}
-  trail.push([ball.u,ball.v]);if(trail.length>14)trail.shift();
-  if(ball.du>0&&ball.u>=RU-.3){riv=near(ball.v,riv,R*.8);const a=(Math.random()-.5)*1.5;ball.du=-sp*Math.cos(a);ball.dv=sp*Math.sin(a);aim=(Math.random()-.5)}
-  if(ball.du<0&&ball.u<=PU+.3&&ball.u>PU-.6&&(!playing||Math.abs(ball.v-me)<R+.2)){
-    const a=playing?(ball.v-me)/R*.75:(Math.random()-.5)*1.2;
-    if(playing){hits++;sp=Math.min(28,sp*1.05);$('hits').textContent=hits}
-    ball.du=sp*Math.cos(a);ball.dv=sp*Math.sin(a);
-  }
-  if(ball.u<-.3)end();
-}
-function loop(t){raf=0;const dt=Math.min(.033,(t-last)/1000||0);last=t;step(dt);draw();if(inView&&(playing||(!still&&!over)))raf=requestAnimationFrame(loop)}
-const run=()=>{if(!raf&&inView&&(playing||(!still&&!over))){last=performance.now();raf=requestAnimationFrame(loop)}};
-function begin(){hits=0;$('hits').textContent=0;over=false;playing=true;sp=13;want=me=5;serve();$('court').classList.add('play');$('msg').textContent='';cv.focus({preventScroll:true});const q=$('court').getBoundingClientRect();if(q.top<64||q.bottom>innerHeight)$('court').scrollIntoView({block:'center'});run()}
-function end(){playing=false;over=true;$('court').classList.remove('play');if(hits>best){best=hits;$('best').textContent=best;try{localStorage.setItem('ms-best',best)}catch(e){}}$('msg').textContent=T[L].gEnd(hits);$('start').textContent=T[L].gAgain}
-$('start').onclick=begin;
-$('court').addEventListener('pointermove',e=>{const r=cv.getBoundingClientRect();want=Math.max(R*.6,Math.min(10-R*.6,(vert?(e.clientX-r.left)/r.width:(e.clientY-r.top)/r.height)*10))});
-addEventListener('keydown',e=>{if(!playing)return;const k={ArrowUp:-1,ArrowLeft:-1,ArrowDown:1,ArrowRight:1}[e.key];if(k){key=k;e.preventDefault()}});
-addEventListener('keyup',e=>{if(e.key.startsWith('Arrow'))key=0});
-const gObs=new IntersectionObserver(([e])=>{inView=e.isIntersecting;run()},{threshold:.15});
-serve();new ResizeObserver(size).observe($('court'));gObs.observe($('court'));
-
 /* arranque */
 $('copy').onclick=async()=>{try{await navigator.clipboard.writeText('miguelsddl@gmail.com');$('copy').textContent=T[L].copied;setTimeout(()=>$('copy').textContent=T[L].copy,2000)}catch(e){location.href='mailto:miguelsddl@gmail.com'}};
-const set=l=>{L=l;try{localStorage.setItem('ms-lang3',l)}catch(e){}render();draw()};
+const set=l=>{L=l;try{localStorage.setItem('ms-lang3',l)}catch(e){}render()};
 $('es').onclick=()=>set('es');$('en').onclick=()=>set('en');
 render();load(0);vidObs.observe(vid);
 }
