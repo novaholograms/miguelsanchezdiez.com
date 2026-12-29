@@ -133,8 +133,8 @@ h3.sub{font:600 15px/1.4 var(--sans);color:var(--mute);margin:0 0 18px}
 .why{font:italic 400 21px/1.45 var(--serif);margin:0 0 16px;max-width:52ch}
 .why em{font:600 14px/1 var(--sans);color:var(--navy);display:block;margin-bottom:8px}
 .proj p.t{color:var(--mute);margin:0;max-width:62ch}
-.figs{display:flex;flex-wrap:wrap;gap:16px 52px;margin-top:26px}
-.figs b{display:block;font:400 clamp(44px,5vw,60px)/1 var(--serif);color:var(--navy);font-variant-numeric:tabular-nums}
+.figs{display:flex;flex-wrap:wrap;gap:16px 36px;margin-top:26px}
+.figs b{display:block;font:400 clamp(38px,4vw,50px)/1 var(--serif);color:var(--navy);font-variant-numeric:tabular-nums}
 .figs span{font-size:15px;color:var(--mute)}
 .clips{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:28px;max-width:520px}
 .clips button{background:none;border:0;padding:0;text-align:left;font-size:15px;line-height:1.4;color:var(--navy);font-weight:600}
@@ -210,13 +210,13 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;ma
         <ul class="list" id="traits"></ul>
       </div>
       <div class="part">
+        <h3 class="sub" data-t="nPas">Pasiones</h3>
+        <ul class="list" id="passions"></ul>
+      </div>
+      <div class="part">
         <h3 class="sub" data-t="nSeek">Qué busco</h3>
         <p class="lead" data-t="k1"></p>
         <p class="body" data-t="k2"></p>
-      </div>
-      <div class="part">
-        <h3 class="sub" data-t="nPas">Pasiones</h3>
-        <ul class="list" id="passions"></ul>
       </div>
     </div>
   </section>
@@ -238,7 +238,7 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;ma
   <section id="projects" class="in row">
     <div class="side">
       <h2 data-t="nProj">Proyectos</h2>
-      <p class="body" data-t="pIntro">Cada proyecto empezó por algo que me importaba. Esta es la historia, en orden.</p>
+      <p class="body" data-t="pIntro">Mis tres proyectos, en orden, y por qué empecé cada uno.</p>
       <div class="tl" id="tl"></div>
     </div>
     <ol class="proj" id="proj"></ol>
@@ -262,26 +262,26 @@ const T={
   intro:"Estudiante de ADE de 22 años. Me dedico a aplicar la IA en diferentes negocios y sectores para mejorar o construir procesos y sistemas.",
   dBase:"Ciudad",dStudy:"Estudios",dStudyV:"ADE · Universidad Autónoma de Madrid, 2027",dLang:"Idiomas",dLangV:"Español (nativo) · Inglés avanzado",nSeek:"Qué busco",k1:"Unas prácticas en una empresa que entienda el impacto de la IA y que tenga una buena cultura y un buen ambiente de trabajo.",k2:"No tengo preferencia de sector: lo que más me importa es el equipo y cómo se trabaja.",dMail:"Correo",
   v1:"Creo que la inteligencia artificial va a transformar muchos sectores de la economía y va a cambiar muchísimos puestos de trabajo. Adaptarse a ella es imprescindible.",
-  v2:"No es algo del futuro: ya está empezando. Yo intento adaptarme de la forma que mejor conozco: usándola cada día para construir cosas y aplicándola en mis propios negocios, donde también hago automatizaciones.",
-  pIntro:"Cada proyecto empezó por algo que me importaba. Esta es la historia, en orden.",
+  v2:"No es algo del futuro: ya está pasando. Yo la uso cada día para crear productos y la aplico en mis propios negocios, donde también hago automatizaciones.",
+  pIntro:"Mis tres proyectos, en orden, y por qué empecé cada uno.",
   cText:"Si quieres conocerme mejor o crees que puedo encajar en tu equipo, escríbeme.",why:"Por qué",top:"Mi mayor cualidad",nDemo:"Mejor ver que creer",dIntro:"Cuatro ejemplos reales de cómo he aplicado la IA en mis negocios.",real:"Grabación real de Nova Manager, con datos ficticios.",bSee:"Ver ejemplos",bPlay:"Juega un punto conmigo",gT:"Juega un punto conmigo",gP:"El pádel es el deporte que practico. Devuelve la bola: con cada golpe va un poco más rápida.",gHow:"Mueve el ratón, desliza el dedo o usa las flechas.",gGo:"Empezar",gAgain:"Otra vez",gHits:"Golpes",gBest:"Tu récord",you:"Tú",gEnd:n=>n?`Punto para Miguel. Has devuelto ${n} ${n===1?"bola":"bolas"}.`:"Punto para Miguel. ¿La revancha?",now:"hoy",watch:"Ver en vídeo",copy:"Copiar correo",copied:"Copiado",write:"Escríbeme"},
  en:{nAbout:"About me",nProj:"Projects",nCon:"Contact",nVis:"My vision",nMe:"Who I am",nPas:"Passions",
   intro:"22-year-old Business Administration student. I apply AI across different businesses and sectors to improve or build processes and systems.",
   dBase:"City",dStudy:"Studies",dStudyV:"Business Administration · Universidad Autónoma de Madrid, 2027",dLang:"Languages",dLangV:"Spanish (native) · English, advanced",nSeek:"What I'm looking for",k1:"An internship at a company that understands the impact of AI and has a great culture and working environment.",k2:"I have no preference for any sector: what matters most to me is the team and the way it works.",dMail:"Email",
   v1:"I believe artificial intelligence will transform many sectors of the economy and change a great many jobs. Adapting to it is essential.",
-  v2:"It isn't the future: it's already starting. I try to adapt the way I know best: using it every day to build things and applying it in my own businesses, where I also build automations.",
-  pIntro:"Every project started with something I cared about. Here's the story, in order.",
+  v2:"It isn't the future: it's already happening. I use it every day to create products and apply it in my own businesses, where I also build automations.",
+  pIntro:"My three projects, in order, and why I started each one.",
   cText:"If you'd like to get to know me better or think I could fit in your team, drop me a line.",why:"Why",top:"My greatest strength",nDemo:"Seeing is believing",dIntro:"Four real examples of how I've applied AI in my businesses.",real:"Real Nova Manager recording, with fictitious data.",bSee:"See examples",bPlay:"Play a point with me",gT:"Play a point with me",gP:"Padel is the sport I play. Return the ball: it gets a little faster with every shot.",gHow:"Move the mouse, slide your finger or use the arrow keys.",gGo:"Start",gAgain:"Play again",gHits:"Shots",gBest:"Your best",you:"You",gEnd:n=>n?`Point to Miguel. You returned ${n} ${n===1?"ball":"balls"}.`:"Point to Miguel. Rematch?",now:"now",watch:"Watch the video",copy:"Copy email",copied:"Copied",write:"Write to me"}
 };
 const TRAITS=[
- {top:1,h:{es:"Me adapto rápido",en:"I adapt fast"},p:{es:"Cuando algo cambia, me pongo al día enseguida. En un mundo que la IA está cambiando, creo que es lo que más vale.",en:"When something changes, I get up to speed quickly. In a world that AI is changing, I think that's what matters most."}},
- {h:{es:"Trabajo en equipo",en:"Team player"},p:{es:"Los mejores proyectos que he hecho los he hecho con otros.",en:"The best projects I've done, I've done with other people."}},
+ {top:1,h:{es:"Me adapto rápido",en:"I adapt fast"},p:{es:"Cuando sale una herramienta nueva, la pruebo y aprendo a usarla enseguida. La IA avanza cada mes, y adaptarse rápido marca la diferencia.",en:"When a new tool comes out, I try it and learn to use it right away. AI moves forward every month, and adapting fast makes the difference."}},
+ {h:{es:"Trabajo en equipo",en:"Team player"},p:{es:"He sacado adelante mis tres proyectos junto a otras personas. Me gusta ayudar a los demás y cumplo con mi parte.",en:"I've built all three of my projects alongside other people. I like helping others and I deliver on my part."}},
  {h:{es:"Comunicativo",en:"Communicative"},p:{es:"Me gusta hablar con la gente, explicar ideas y escuchar.",en:"I enjoy talking to people, explaining ideas and listening."}},
- {h:{es:"Rápido ejecutando",en:"Quick to execute"},p:{es:"Prefiero probar una idea a darle vueltas: primero se lanza, luego se mejora.",en:"I'd rather test an idea than overthink it: launch first, then improve."}}
+ {h:{es:"Rápido al ejecutar",en:"Quick to execute"},p:{es:"Prefiero probar una idea cuanto antes que darle mil vueltas: la lanzo, veo qué falla y la mejoro.",en:"I'd rather test an idea early than overthink it: I launch it, see what fails and improve it."}}
 ];
 const PASSIONS=[
  {h:{es:"El deporte, y sobre todo el pádel",en:"Sport, and above all padel"},p:{es:"Me gustan todos los deportes, pero el pádel es el que practico. Y construí una app alrededor de él.",en:"I love every sport, but padel is the one I play. And I built an app around it."}},
- {h:{es:"La empresa y el mundo startup",en:"Business and the startup world"},p:{es:"Me apasiona ver cómo una idea se convierte en un producto y después en un negocio. Por eso estudio ADE y por eso he montado mis propios proyectos.",en:"I love seeing an idea turn into a product and then into a business. That's why I study Business Administration and why I've started my own projects."}}
+ {h:{es:"El mundo empresarial y las startups",en:"The business world and startups"},p:{es:"Me apasiona ver cómo una idea se convierte en un producto y después en un negocio. Por eso estudio ADE y por eso he montado mis propios proyectos.",en:"I love seeing an idea turn into a product and then into a business. That's why I study Business Administration and why I've started my own projects."}}
 ];
 const DEMOS=[
  {src:"demo-padel.mp4",poster:"demo-padel.jpg",b:"PadelShot AI",h:{es:"Nuestro modelo de IA analizando un punto real",en:"Our AI model analysing a real point"},p:{es:"Hemos entrenado un modelo de inteligencia artificial propio que detecta a los jugadores, la bola y cada golpe, y cuenta los errores no forzados y todas las estadísticas del partido de pádel.",en:"We trained our own artificial intelligence model that detects the players, the ball and every stroke, and counts unforced errors and every padel match statistic."}},
@@ -291,17 +291,17 @@ const DEMOS=[
 ];
 const PROJ=[
  {y:"2023",a:[2023,8],z:[2025,6],n:"Scentia Incense",m:{es:"Cofundador · sep 2023 – jun 2025",en:"Co-founder · Sep 2023 – Jun 2025"},
-  w:{es:"Me apasiona la empresa, y quería comprobar si era capaz de montar un negocio desde cero.",en:"I'm passionate about business, and I wanted to find out whether I could build one from scratch."},
-  t:{es:"Cofundé una marca de inciensos en Shopify: diseñé y lancé la tienda, creé el logo y la identidad de marca, y gestioné los proveedores en Alibaba. Lo que más me enseñó fue el contenido: el TikTok de la marca despegó y aprendí que la distribución puede hacer o deshacer un producto.",en:"I co-founded an incense brand on Shopify: I designed and launched the store, created the logo and brand identity, and managed suppliers on Alibaba. What taught me most was content: the brand's TikTok took off, and I learned that distribution can make or break a product."},
-  f:[["90K+",{es:"seguidores en TikTok",en:"TikTok followers"}],["50M+",{es:"visualizaciones",en:"video views"}]]},
+  w:{es:"Me apasiona el mundo empresarial, y quería comprobar si era capaz de montar un negocio desde cero.",en:"I'm passionate about the business world, and I wanted to find out whether I could build one from scratch."},
+  t:{es:"Cofundé una marca de inciensos en Shopify: diseñé y lancé la tienda, creé el logo y la identidad de marca, y gestioné los proveedores en Alibaba. Donde más aprendí fue creando contenido: el TikTok de la marca despegó y entendí que saber dar a conocer un producto importa tanto como el producto en sí.",en:"I co-founded an incense brand on Shopify: I designed and launched the store, created the logo and brand identity, and managed suppliers on Alibaba. I learned the most from creating content: the brand's TikTok took off, and I understood that getting a product known matters as much as the product itself."},
+  f:[["+7K €",{es:"en ventas",en:"in sales"}],["+90K",{es:"seguidores en TikTok",en:"TikTok followers"}],["+50M",{es:"visualizaciones",en:"video views"}]]},
  {y:"2025",a:[2025,8],v:[1,2],n:"Nova Manager",u:"https://novamanager.es",d:"novamanager.es",m:{es:"AI Product Manager · sep 2025 – actualidad",en:"AI Product Manager · Sep 2025 – present"},
-  w:{es:"Empezaban a salir herramientas por todas partes y llegaba el boom de la IA. Quería estar dentro, aplicándola a un problema real.",en:"Tools were appearing everywhere and the AI boom was starting. I wanted to be part of it, applying AI to a real problem."},
+  w:{es:"Empezaban a salir herramientas por todas partes y llegaba el boom de la IA. Quería aprovecharla para resolver un problema real.",en:"Tools were appearing everywhere and the AI boom was starting. I wanted to use it to solve a real problem."},
   t:{es:"Nova Manager es una plataforma que usan asociaciones de concesionarios de coches para organizar sus comités, negociaciones y reuniones. Coordino con los clientes y el equipo, y he creado funciones con IA: actas de reunión que se redactan solas con Google Gemini y un asistente que responde preguntas sobre los datos de cada asociación.",en:"Nova Manager is a platform that car dealer associations use to run their committees, negotiations and meetings. I coordinate with clients and the team, and I've built AI features: meeting minutes that write themselves with Google Gemini, and an assistant that answers questions about each association's data."},
   f:[]},
  {y:"2026",a:[2026,1],v:[0,3],n:"PadelShot AI",u:"https://padelshotai.com",d:"padelshotai.com",m:{es:"Cofundador · feb 2026 – actualidad",en:"Co-founder · Feb 2026 – present"},
   w:{es:"El pádel es mi pasión y era una herramienta que a mí me hacía falta. Pensé que a mucha más gente le podría venir bien.",en:"Padel is my passion, and it was a tool I needed myself. I thought many more people could use it too."},
   t:{es:"Es un entrenador de pádel con IA: grabas un golpe y la app analiza tu técnica con visión artificial. Empecé con una primera versión sencilla para validar la idea y, cuando vi que funcionaba, construí la app completa.",en:"It's an AI padel coach: you record a stroke and the app analyses your technique with computer vision. I started with a simple first version to validate the idea and, once I saw it worked, built the full app."},
-  f:[["7K+",{es:"descargas en App Store y Google Play",en:"downloads on the App Store and Google Play"}]]}
+  f:[["+7K",{es:"descargas en App Store y Google Play",en:"downloads on the App Store and Google Play"}]]}
 ];
 const $=i=>document.getElementById(i), all=(q,r=document)=>[...r.querySelectorAll(q)];
 const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -348,9 +348,9 @@ let tk=0;addEventListener('scroll',()=>{if(!tk)tk=requestAnimationFrame(()=>{tk=
 /* cifras */
 const counted=new Set();
 const figObs=new IntersectionObserver(es=>es.forEach(e=>{
-  if(!e.isIntersecting)return;const el=e.target,m=el.dataset.n.match(/^(\d+)(.*)$/);figObs.unobserve(el);
+  if(!e.isIntersecting)return;const el=e.target,m=el.dataset.n.match(/^(\D*)(\d+)(.*)$/);figObs.unobserve(el);
   if(still||counted.has(el.dataset.n))return;counted.add(el.dataset.n);
-  const t0=performance.now(),f=t=>{const k=Math.min(1,(t-t0)/1100);el.textContent=Math.round(m[1]*(1-(1-k)**3))+m[2];if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f);
+  const t0=performance.now(),f=t=>{const k=Math.min(1,(t-t0)/1100);el.textContent=m[1]+Math.round(m[2]*(1-(1-k)**3))+m[3];if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f);
 }),{threshold:.6});
 
 function render(){
